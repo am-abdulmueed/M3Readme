@@ -1,4 +1,4 @@
-export const CLIENT_ID = "Ov23liY5DJwj4qqF4gPH";
+export const CLIENT_ID = "Ov23li7IvwZrjmUAseHr";
 const ORIGINS = ["https://am-abdulmueed.me", "https://am-abdulmueed.github.io", "http://localhost:5230"];
 
 export function cors(req, res) {
