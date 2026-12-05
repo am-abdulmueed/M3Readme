@@ -3,7 +3,7 @@
 Generator of GitHub profile READMEs in the Material 3 Expressive style. The profile is set up on the site and installed into the profile repository. A GitHub Action then refreshes the stats every hour.
 
 <p align="center">
-  <a href="https://am-abdulmueed.me/M3Readme/"><b>Open the generator</b></a>
+  <a href="https://am-abdulmueed.me/m3readme/"><b>Open the generator</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/am-abdulmueed">Live example</a>
   &nbsp;·&nbsp;
@@ -71,7 +71,7 @@ Generator of GitHub profile READMEs in the Material 3 Expressive style. The prof
 
 ## Usage
 
-1. Open the [generator](https://am-abdulmueed.me/M3Readme/) and enter a GitHub username.
+1. Open the [generator](https://am-abdulmueed.me/m3readme/) and enter a GitHub username.
 2. Set up the blocks and press **Download**.
 3. **Install to GitHub** signs in with a GitHub code, creates the profile repository and uploads the files.
 

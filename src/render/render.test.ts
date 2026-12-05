@@ -83,7 +83,7 @@ describe("render", () => {
     const files = render(c, data, icons, null, ["light"]);
     const md = readme(c, data, files);
     expect(md).toContain(SITE_URL);
-    expect(SITE_URL).toBe("https://am-abdulmueed.me/M3Readme");
+    expect(SITE_URL).toBe("https://am-abdulmueed.me/m3readme");
     expect(REPO_URL).toBe("https://github.com/am-abdulmueed/M3Readme");
   });
 

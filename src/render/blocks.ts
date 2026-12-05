@@ -4,7 +4,7 @@ import type { Config, Data, Icons, LinkButton, Palette, Repo, ShapeName, Social 
 export const W = 840;
 export const CARD_SHAPES: ShapeName[] = ["cookie", "clover", "sunny", "flower"];
 export const REPO_URL = "https://github.com/am-abdulmueed/M3Readme";
-export const SITE_URL = "https://am-abdulmueed.me/M3Readme";
+export const SITE_URL = "https://am-abdulmueed.me/m3readme";
 
 const ICON_RULES: [string[], string][] = [
   [["zip", "archive", "7-zip", "rar"], "folder_zip"],
