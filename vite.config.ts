@@ -3,6 +3,6 @@ import react from "@vitejs/plugin-react";
 
 export default defineConfig(({ command }) => ({
   plugins: [react()],
-  base: command === "build" ? "/M3Readme/" : "/",
+  base: command === "build" ? "/m3readme/" : "/",
   server: { port: 5230 },
 }));
