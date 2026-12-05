@@ -87,7 +87,7 @@ To change the profile later, edit `profile.json` in the repository or set it up 
 ## Built with M3Readme
 
 - [am-abdulmueed](https://github.com/am-abdulmueed)
-- [jaival-11](https://github.com/jaival-11)
+- [Beta-AE](https://github.com/BetaAE)
 
 Profiles built with the generator can be added to this list with a pull request.
 
